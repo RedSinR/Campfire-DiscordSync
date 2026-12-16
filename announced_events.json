@@ -1,6 +1,9 @@
 {
   "announced": [
+    "https://campfire.scopely.com/discover/meetup/172ba2ed-0bb3-4cbf-ba63-ba70b58fad2c",
+    "https://campfire.scopely.com/discover/meetup/4b6b5d1b-09e6-432e-a697-9628edf2ce6a",
     "https://campfire.scopely.com/discover/meetup/65a61b9e-aa54-4f76-9b8d-65b40fb8b852",
+    "https://campfire.scopely.com/discover/meetup/66287ba9-c992-426c-8050-b671af2277e5",
     "https://campfire.scopely.com/discover/meetup/8f3e353b-2c5f-44e7-bad7-d3bd1c67eecb",
     "https://campfire.scopely.com/discover/meetup/b327aac7-9c89-4be8-927a-b1f0c3bb1b43",
     "https://campfire.scopely.com/discover/meetup/d7d89759-b5ea-4f17-8139-73c40882c248"
@@ -9,6 +12,18 @@
     "https://campfire.scopely.com/discover/meetup/b327aac7-9c89-4be8-927a-b1f0c3bb1b43": {
       "message_id": "1581984676736933982",
       "end_time": "2026-12-16T19:00:00-08:00"
+    },
+    "https://campfire.scopely.com/discover/meetup/4b6b5d1b-09e6-432e-a697-9628edf2ce6a": {
+      "message_id": "1582603695512621237",
+      "end_time": "2026-12-18T20:00:00-08:00"
+    },
+    "https://campfire.scopely.com/discover/meetup/172ba2ed-0bb3-4cbf-ba63-ba70b58fad2c": {
+      "message_id": "1582603700495454408",
+      "end_time": "2026-12-19T17:00:00-08:00"
+    },
+    "https://campfire.scopely.com/discover/meetup/66287ba9-c992-426c-8050-b671af2277e5": {
+      "message_id": "1582603702219440218",
+      "end_time": "2026-12-19T13:00:00-08:00"
     }
   }
 }
