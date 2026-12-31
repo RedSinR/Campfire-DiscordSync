@@ -1,6 +1,5 @@
 {
   "announced": [
-    "https://campfire.scopely.com/discover/meetup/652876c7-228b-4502-932c-fd24db7dbe9f",
     "https://campfire.scopely.com/discover/meetup/65a61b9e-aa54-4f76-9b8d-65b40fb8b852",
     "https://campfire.scopely.com/discover/meetup/8f3e353b-2c5f-44e7-bad7-d3bd1c67eecb",
     "https://campfire.scopely.com/discover/meetup/aa4ebaba-1906-4ed0-912b-9505b549b915",
@@ -8,10 +7,6 @@
     "https://campfire.scopely.com/discover/meetup/d7d89759-b5ea-4f17-8139-73c40882c248"
   ],
   "messages": {
-    "https://campfire.scopely.com/discover/meetup/652876c7-228b-4502-932c-fd24db7dbe9f": {
-      "message_id": "1586519458715799703",
-      "end_time": "2026-12-30T19:00:00-08:00"
-    },
     "https://campfire.scopely.com/discover/meetup/aa4ebaba-1906-4ed0-912b-9505b549b915": {
       "message_id": "1586519461756801047",
       "end_time": "2027-01-01T20:00:00-08:00"
